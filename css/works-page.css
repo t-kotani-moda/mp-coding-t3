@@ -1,0 +1,290 @@
+/* ============================================
+   Works Page
+   ============================================ */
+.works-page {
+  background-color: #f4f4ef;
+  padding: 0 0 120px;
+}
+
+.works-page__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* ============================================
+   Category Filter
+   ============================================ */
+.works-page__filter {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid #bbb2ad;
+  margin-bottom: 48px;
+}
+
+.works-page__filter-label {
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #2b0f09;
+  flex-shrink: 0;
+  padding-top: 6px;
+}
+
+.works-page__filter-tags {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.works-page__filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.works-page__tag {
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  color: #2b0f09;
+  background-color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 20px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.works-page__tag:hover {
+  opacity: 0.7;
+}
+
+.works-page__tag.is-active {
+  background-color: #ffb300;
+  border-color: #ffb300;
+  color: #2b0f09;
+  font-weight: 700;
+}
+
+/* ============================================
+   Works Grid
+   ============================================ */
+.works-page__grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 32px 16px;
+}
+
+.works-page__card {
+  display: block;
+  text-decoration: none;
+  transition: opacity 0.3s;
+}
+
+.works-page__card:hover {
+  opacity: 0.7;
+}
+
+.works-page__card-image {
+  margin-bottom: 10px;
+  aspect-ratio: 210 / 297;
+  background-color: #e8e4df;
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.works-page__card-image img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.works-page__card-title {
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: #2b0f09;
+  line-height: 1.5;
+  margin-bottom: 6px;
+}
+
+.works-page__card-date {
+  font-family: "Jost", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+  color: #6b5b4f;
+}
+
+/* ============================================
+   Pagination (reuse news-page styles)
+   ============================================ */
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 64px;
+  padding-top: 64px;
+  border-top: 1px solid #bbb2ad;
+}
+
+.pagination__prev,
+.pagination__next {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: "Jost", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  color: #2b0f09;
+  background-color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 16px;
+  transition: opacity 0.3s;
+}
+
+.pagination__prev:hover,
+.pagination__next:hover {
+  opacity: 0.6;
+}
+
+.pagination__prev.is-disabled,
+.pagination__next.is-disabled {
+  opacity: 0.3;
+  pointer-events: none;
+}
+
+.pagination__arrow-icon {
+  height: 14px;
+  width: auto;
+}
+
+.pagination__arrow-icon--prev {
+  transform: scaleX(-1);
+}
+
+.pagination__numbers {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pagination__number {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  font-family: "Jost", sans-serif;
+  font-size: 15px;
+  font-weight: 400;
+  color: #2b0f09;
+  transition: opacity 0.3s;
+}
+
+.pagination__number:hover {
+  opacity: 0.6;
+}
+
+.pagination__number.is-current {
+  background-color: #ffb300;
+  color: #2b0f09;
+  font-weight: 500;
+  border-radius: 4px;
+  pointer-events: none;
+}
+
+.pagination__dots {
+  font-family: "Jost", sans-serif;
+  font-size: 15px;
+  color: #6b5b4f;
+  padding: 0 4px;
+}
+
+/* ============================================
+   Responsive
+   ============================================ */
+@media (max-width: 768px) {
+  .works-page {
+    padding: 0 0 64px;
+  }
+
+  .works-page__inner {
+    padding: 0 20px;
+  }
+
+  /* Filter */
+  .works-page__filter {
+    flex-direction: column;
+    gap: 16px;
+    padding-bottom: 32px;
+    margin-bottom: 32px;
+  }
+
+  .works-page__filter-label {
+    padding-top: 0;
+    font-size: 13px;
+  }
+
+  .works-page__filter-tags {
+    gap: 8px;
+  }
+
+  .works-page__tag {
+    font-size: 13px;
+    padding: 5px 14px;
+  }
+
+  /* Grid */
+  .works-page__grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px 12px;
+  }
+
+  .works-page__card-title {
+    font-size: 12px;
+  }
+
+  .works-page__card-date {
+    font-size: 11px;
+  }
+
+  /* Pagination */
+  .pagination {
+    margin-top: 40px;
+    flex-wrap: nowrap;
+    gap: 8px;
+  }
+
+  .pagination__prev,
+  .pagination__next {
+    font-size: 12px;
+    padding: 6px 12px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .pagination__numbers {
+    gap: 4px;
+  }
+
+  .pagination__number {
+    width: 28px;
+    height: 28px;
+    font-size: 13px;
+  }
+
+  .pagination__arrow-icon {
+    height: 12px;
+  }
+}

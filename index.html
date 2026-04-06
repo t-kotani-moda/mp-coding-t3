@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MANHATTAN PEOPLE, INC.</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script type="importmap">
+  { "imports": { "three": "https://unpkg.com/three@0.160.0/build/three.module.js" } }
+  </script>
+</head>
+<body class="is-loading">
+
+  <!-- Loading Curtain -->
+  <div id="loading-curtain" class="loading-curtain">
+    <div class="loading-curtain__logo">
+      <img src="images/logo-footer.png" alt="MANHATTAN PEOPLE, INC.">
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="/" class="header__logo">
+        <img src="images/logo.png" alt="MANHATTAN PEOPLE, INC." class="header__logo-symbol">
+        <img src="images/logo-text.png" alt="MANHATTAN PEOPLE, INC." class="header__logo-text">
+      </a>
+      <button class="header__hamburger" aria-label="メニュー">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="header__nav">
+        <ul>
+          <li><a href="#news">NEWS</a></li>
+          <li><a href="#works">WORKS</a></li>
+          <li><a href="#about">ABOUT US</a></li>
+          <li><a href="recruit.html">RECRUIT</a></li>
+          <li><a href="#contact">CONTACT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero__content">
+      <h1 class="hero__title">
+        <span class="hero__title-line">BE <strong>SEEN.</strong></span>
+        <span class="hero__title-line">BE <strong>HEARD.</strong></span>
+      </h1>
+      <p class="hero__subtitle">
+        私たちは、作品と世の中の幸福な出会いを創出する、<br>
+        宣伝のプロフェッショナル集団です。
+      </p>
+    </div>
+
+    <!-- 3D slider - normal flow between copy and about -->
+    <div class="hero__slider">
+      <canvas id="hero-canvas"></canvas>
+    </div>
+
+    <!-- About - overlaps bottom of slider -->
+    <div class="about" id="about">
+      <div class="about__inner">
+        <div class="about__image">
+          <img src="images/about-office.jpg" alt="オフィス">
+        </div>
+        <div class="about__text">
+          <div class="about__badge">
+            <img src="images/45th-badge.png" alt="45th Anniversary">
+          </div>
+          <h2 class="about__heading">45年の実績。未来へ届ける感動</h2>
+          <p class="about__description">
+            エンターテインメント・コンテンツのPRのみに特化し、磨き上げてきた「伝える技術」。<br>
+            時代が変わり、メディアが変わっても、私たちが守り続けるのは「作品の魂」を人々の心へ届けること。<br>
+            ただ情報を広めるだけではない。私たちは、作品と世の中の幸福な出会いを創出する、宣伝のプロフェッショナル集団です。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Works -->
+  <section class="works" id="works">
+    <div class="works__header">
+      <div class="works__header-inner">
+        <h2 class="works__heading">WORKS</h2>
+      </div>
+    </div>
+    <div class="works__body">
+    <div class="works__inner">
+
+      <!-- MOVIES -->
+      <div class="works__category">
+        <h3 class="works__category-title"><a href="#">MOVIES <img src="images/works/arrow-icon.png" alt="" class="works__arrow-icon"></a></h3>
+        <div class="works__carousel">
+          <button class="works__carousel-btn works__carousel-btn--prev" aria-label="前へ"><img src="images/works/btn-prev.png" alt=""></button>
+          <div class="works__carousel-track">
+            <a href="#" class="works__card">
+              <div class="works__card-image"><img src="images/works/dummy-poster.png" alt=""></div>
+              <p class="works__card-title">恋にまる病</p>
+            </a>
+            <a href="#" class="works__card">
+              <div class="works__card-image"><img src="images/works/donketsu.png" alt=""></div>
+              <p class="works__card-title">ドンケツ</p>
+            </a>
+            <a href="#" class="works__card">
+              <div class="works__card-image"><img src="images/works/ultraman.png" alt=""></div>
+              <p class="works__card-title">ウルトラマン</p>
+            </a>
+            <a href="#" class="works__card">
+              <div class="works__card-image"><img src="images/works/donketsu.png" alt=""></div>
+              <p class="works__card-title">ドンケツ</p>
+            </a>
+            <a href="#" class="works__card">
+              <div class="works__card-image"><img src="images/works/dummy-poster.png" alt=""></div>
+              <p class="works__card-title">カラダ探し THE LAST NIGHT</p>
+            </a>
+            <a href="#" class="works__card">
+              <div class="works__card-image"><img src="images/works/dummy-poster.png" alt=""></div>
+              <p class="works__card-title">ヒックとドラゴン</p>
+            </a>
+            <a href="#" class="works__card">
+              <div class="works__card-image"><img src="images/works/dummy-poster.png" alt=""></div>
+              <p class="works__card-title">劇場版「緊急取調室 FINAL」</p>
+            </a>
+          </div>
+          <button class="works__carousel-btn works__carousel-btn--next" aria-label="次へ"><img src="images/works/btn-next.png" alt=""></button>
+        </div>
+      </div>
+
+      <!-- VOD/OTHERS -->
+      <div class="works__category">
+        <h3 class="works__category-title"><a href="#">VOD/OTHERS <img src="images/works/arrow-icon.png" alt="" class="works__arrow-icon"></a></h3>
+        <div class="works__carousel">
+          <button class="works__carousel-btn works__carousel-btn--prev" aria-label="前へ"><img src="images/works/btn-prev.png" alt=""></button>
+          <div class="works__carousel-track">
+            <a href="#" class="works__card">
+              <div class="works__card-image"><img src="images/works/dummy-poster.png" alt=""></div>
+              <p class="works__card-title">恋にまる病</p>
+            </a>
+            <a href="#" class="works__card">
+              <div class="works__card-image"><img src="images/works/dummy-poster.png" alt=""></div>
+              <p class="works__card-title">死霊館 最後の儀式</p>
+            </a>
+            <a href="#" class="works__card">
+              <div class="works__card-image"><img src="images/works/dummy-poster.png" alt=""></div>
+              <p class="works__card-title">ワンバトル・アフター・アナザー</p>
+            </a>
+            <a href="#" class="works__card">
+              <div class="works__card-image"><img src="images/works/dummy-poster.png" alt=""></div>
+              <p class="works__card-title">ワンバトル・アフター・アナザー</p>
+            </a>
+            <a href="#" class="works__card">
+              <div class="works__card-image"><img src="images/works/dummy-poster.png" alt=""></div>
+              <p class="works__card-title">死霊館 最後の儀式</p>
+            </a>
+            <a href="#" class="works__card">
+              <div class="works__card-image"><img src="images/works/dummy-poster.png" alt=""></div>
+              <p class="works__card-title">死霊館 最後の儀式</p>
+            </a>
+            <a href="#" class="works__card">
+              <div class="works__card-image"><img src="images/works/dummy-poster.png" alt=""></div>
+              <p class="works__card-title">10 DANCE</p>
+            </a>
+          </div>
+          <button class="works__carousel-btn works__carousel-btn--next" aria-label="次へ"><img src="images/works/btn-next.png" alt=""></button>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <!-- Promotion -->
+  <section class="promotion" id="promotion">
+    <div class="promotion__inner">
+      <h2 class="promotion__heading">
+        戦略から拡散まで、<br>ワンストップ・プロモーション。
+      </h2>
+      <p class="promotion__lead">
+        映画・配信作品のプロモーションにおいて、実績豊富なPR/メディアリレーションを軸として、<br>
+        宣伝全体を統括するプロデュース業務や子会社である株式会社ULMと連携して行う<br>
+        デジタルキャンペーン、SNS施策など宣伝全体をお任せいただけます。
+      </p>
+      <p class="promotion__note">※各領域単体でのご相談も歓迎しています</p>
+
+      <div class="promotion__diagram">
+        <div class="promotion__circles">
+          <div class="promotion__circle-group promotion__circle-group--left">
+            <img src="images/promotion/publicity.png" alt="PUBLICITY - PR／メディアリレーション" class="promotion__circle-img promotion__circle-img--pc">
+            <img src="images/promotion/publicity-sp.png" alt="PUBLICITY - PR／メディアリレーション" class="promotion__circle-img promotion__circle-img--sp">
+            <a href="#" class="promotion__link">PR／メディアリレーション <img src="images/works/arrow-icon.png" alt="" class="promotion__link-arrow"></a>
+          </div>
+          <div class="promotion__circle-group promotion__circle-group--center">
+            <div class="promotion__top-label">
+              <p class="promotion__diagram-title">PROMOTION</p>
+              <p class="promotion__diagram-subtitle">映画・配信作品プロモーション</p>
+            </div>
+            <img src="images/promotion/planning.png" alt="PLANNING - 宣伝プロデュース" class="promotion__circle-img">
+            <a href="#" class="promotion__link">宣伝プロデュース <img src="images/works/arrow-icon.png" alt="" class="promotion__link-arrow"></a>
+          </div>
+          <div class="promotion__circle-group promotion__circle-group--right">
+            <img src="images/promotion/digital.png" alt="DIGITAL PROMOTION - デジタルプロモーション" class="promotion__circle-img promotion__circle-img--pc">
+            <img src="images/promotion/digital-sp.png" alt="DIGITAL PROMOTION - デジタルプロモーション" class="promotion__circle-img promotion__circle-img--sp">
+            <a href="#" class="promotion__link">デジタルプロモーション <img src="images/works/arrow-icon.png" alt="" class="promotion__link-arrow"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clients -->
+  <section class="clients">
+    <div class="clients__inner">
+      <h2 class="clients__heading">OUR CLIENTS</h2>
+      <div class="clients__image">
+        <img src="images/clients/clients-all.png" alt="クライアント企業ロゴ一覧">
+      </div>
+      <p class="clients__note">順不同／事例公開許可企業のみ抜粋</p>
+    </div>
+  </section>
+
+  <!-- News -->
+  <section class="news" id="news">
+    <div class="news__inner">
+      <h2 class="news__heading"><a href="#">NEWS <img src="images/works/arrow-icon.png" alt="" class="news__arrow-icon"></a></h2>
+      <ul class="news__list">
+        <li class="news__item">
+          <a href="#">
+            <time class="news__date">2026.3.1</time>
+            <span class="news__title">ウェブサイトをリニューアルしました</span>
+            <span class="news__arrow">&#10095;</span>
+          </a>
+        </li>
+        <li class="news__item">
+          <a href="#">
+            <time class="news__date">2025.10.1</time>
+            <span class="news__title">LLMOソリューション「LLMO COMPASS」サービス開始</span>
+            <span class="news__arrow">&#10095;</span>
+          </a>
+        </li>
+        <li class="news__item">
+          <a href="#">
+            <time class="news__date">2024.4.8</time>
+            <span class="news__title">「fapri」サービス開始</span>
+            <span class="news__arrow">&#10095;</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__logo">
+        <img src="images/logo-footer.png" alt="MANHATTAN PEOPLE, INC.">
+      </div>
+      <p class="footer__copyright">&copy; MANHATTAN PEOPLE, INC.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/hero-slider.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CONTACT | MANHATTAN PEOPLE, INC.</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/about.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="/" class="header__logo">
+        <img src="images/logo.png" alt="MANHATTAN PEOPLE, INC." class="header__logo-symbol">
+        <img src="images/logo-text.png" alt="MANHATTAN PEOPLE, INC." class="header__logo-text">
+      </a>
+      <button class="header__hamburger" aria-label="メニュー">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="header__nav">
+        <ul>
+          <li><a href="index.html#news">NEWS</a></li>
+          <li><a href="index.html#works">WORKS</a></li>
+          <li><a href="about.html">ABOUT US</a></li>
+          <li><a href="recruit.html">RECRUIT</a></li>
+          <li><a href="contact.html" class="is-current">CONTACT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Breadcrumb -->
+  <div class="breadcrumb">
+    <div class="breadcrumb__inner">
+      <a href="index.html">TOP</a>
+      <span class="breadcrumb__separator">&gt;</span>
+      <span>CONTACT</span>
+    </div>
+  </div>
+
+  <!-- Page Title -->
+  <section class="page-title">
+    <h1 class="page-title__heading">CONTACT</h1>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="contact">
+    <div class="contact__inner">
+      <h2 class="contact__heading">お問い合わせフォーム</h2>
+
+      <form class="contact__form" action="#" method="post">
+        <div class="contact__field">
+          <label class="contact__label" for="inquiry-type">お問い合わせの種類</label>
+          <div class="contact__select-wrap">
+            <select class="contact__select" id="inquiry-type" name="inquiry-type">
+              <option value="press">マスコミ・プレスの方（弊社担当案件について）</option>
+              <option value="general">一般のお問い合わせ</option>
+            </select>
+          </div>
+          <p class="contact__note">※上記で「マスコミ・プレスの方」を選択された方は作品名・案件名を記載ください</p>
+        </div>
+
+        <div class="contact__field">
+          <label class="contact__label" for="name">お名前</label>
+          <input class="contact__input" type="text" id="name" name="name">
+        </div>
+
+        <div class="contact__field">
+          <label class="contact__label" for="organization">ご所属・ご媒体名</label>
+          <input class="contact__input" type="text" id="organization" name="organization">
+        </div>
+
+        <div class="contact__field">
+          <label class="contact__label" for="email">メールアドレス</label>
+          <input class="contact__input" type="email" id="email" name="email">
+        </div>
+
+        <div class="contact__field">
+          <label class="contact__label" for="phone">電話番号</label>
+          <input class="contact__input" type="tel" id="phone" name="phone">
+        </div>
+
+        <div class="contact__field">
+          <label class="contact__label" for="message">お問い合わせ内容<span class="contact__label-note">※作品への問い合わせの方は必ず作品名の記載をお願い致します。</span></label>
+          <textarea class="contact__textarea" id="message" name="message" rows="8"></textarea>
+        </div>
+
+        <div class="contact__submit">
+          <button class="contact__btn" type="submit">送信する　＞</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__logo">
+        <img src="images/logo-footer.png" alt="MANHATTAN PEOPLE, INC.">
+      </div>
+      <p class="footer__copyright">&copy; MANHATTAN PEOPLE, INC.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,243 @@
+/* ============================================
+   Privacy Philosophy (cream section)
+   ============================================ */
+.privacy-philosophy {
+  background-color: #f4f4ef;
+  padding: 0 0 120px;
+}
+
+.privacy-philosophy__inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.privacy-philosophy__heading {
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #2b0f09;
+  margin-bottom: 32px;
+}
+
+.privacy-philosophy__body {
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 15px;
+  line-height: 2.2;
+  letter-spacing: -0.04em;
+  color: #3b2a1a;
+}
+
+.privacy-philosophy__body p {
+  margin-bottom: 24px;
+}
+
+.privacy-philosophy__body p:last-child {
+  margin-bottom: 0;
+}
+
+.privacy-philosophy__signature {
+  margin-top: 60px;
+  text-align: right;
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 15px;
+  color: #3b2a1a;
+  line-height: 2;
+}
+
+/* ============================================
+   Privacy Details (dark section)
+   ============================================ */
+.privacy-details {
+  background-color: #2b1f1a;
+  padding: 100px 0 120px;
+}
+
+.privacy-details__inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.privacy-details__section-title {
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 24px;
+}
+
+.privacy-details__text {
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 14px;
+  line-height: 2;
+  color: #ddd;
+  margin-bottom: 32px;
+}
+
+/* Tables for section 1 */
+.privacy-details__table-group {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  margin-bottom: 64px;
+}
+
+.privacy-details__table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #aca1a0;
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #ddd;
+}
+
+.privacy-details__table td {
+  padding: 8px 16px;
+}
+
+.privacy-details__table-header td {
+  border-bottom: 1px solid #aca1a0;
+  color: #fff;
+}
+
+.privacy-details__table-header td:first-child {
+  font-weight: 700;
+  width: 50%;
+  border-right: 1px solid #aca1a0;
+}
+
+.privacy-details__table td p {
+  margin: 0;
+}
+
+/* Bullet list */
+.privacy-details__list {
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 14px;
+  line-height: 2;
+  color: #ddd;
+  margin-bottom: 64px;
+  padding-left: 1.5em;
+  list-style: square;
+}
+
+.privacy-details__list li {
+  margin-bottom: 4px;
+}
+
+/* Info tables for sections 6 & 7 */
+.privacy-details__info-table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #aca1a0;
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #ddd;
+  margin-bottom: 64px;
+}
+
+.privacy-details__info-table th,
+.privacy-details__info-table td {
+  padding: 8px 16px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid #aca1a0;
+}
+
+.privacy-details__info-table tr:last-child th,
+.privacy-details__info-table tr:last-child td {
+  border-bottom: none;
+}
+
+.privacy-details__info-table th {
+  width: 200px;
+  font-weight: 400;
+  color: #ddd;
+  white-space: nowrap;
+  border-right: 1px solid #aca1a0;
+}
+
+/* ============================================
+   Responsive
+   ============================================ */
+@media (max-width: 768px) {
+  .privacy-philosophy {
+    padding: 0 0 64px;
+  }
+
+  .privacy-philosophy__inner {
+    padding: 0 20px;
+  }
+
+  .privacy-philosophy__heading {
+    font-size: 18px;
+    margin-bottom: 24px;
+  }
+
+  .privacy-philosophy__body {
+    font-size: 14px;
+    line-height: 2;
+  }
+
+  .privacy-philosophy__body p {
+    margin-bottom: 20px;
+  }
+
+  .privacy-philosophy__signature {
+    margin-top: 40px;
+    font-size: 14px;
+  }
+
+  .privacy-details {
+    padding: 64px 0 64px;
+  }
+
+  .privacy-details__inner {
+    padding: 0 20px;
+  }
+
+  .privacy-details__section-title {
+    font-size: 18px;
+    margin-bottom: 20px;
+  }
+
+  .privacy-details__text {
+    font-size: 13px;
+  }
+
+  .privacy-details__table {
+    font-size: 13px;
+  }
+
+  .privacy-details__table-header td:first-child {
+    width: auto;
+  }
+
+  .privacy-details__list {
+    font-size: 13px;
+  }
+
+  .privacy-details__info-table {
+    font-size: 13px;
+  }
+
+  .privacy-details__info-table th {
+    width: auto;
+    white-space: normal;
+  }
+
+  .privacy-details__info-table th,
+  .privacy-details__info-table td {
+    display: block;
+    width: 100%;
+    padding: 8px 12px;
+  }
+
+  .privacy-details__info-table th {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+}

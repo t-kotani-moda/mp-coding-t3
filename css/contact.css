@@ -1,0 +1,172 @@
+/* ============================================
+   Contact
+   ============================================ */
+.contact {
+  background-color: #f4f4ef;
+  padding: 0 0 120px;
+}
+
+.contact__inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+.contact__heading {
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #2b0f09;
+  margin-bottom: 40px;
+}
+
+/* Form */
+.contact__form {
+  max-width: 860px;
+}
+
+.contact__field {
+  margin-bottom: 32px;
+}
+
+.contact__label {
+  display: block;
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #2b0f09;
+  margin-bottom: 10px;
+}
+
+.contact__label-note {
+  font-weight: 400;
+  font-size: 13px;
+}
+
+.contact__note {
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 13px;
+  color: #3b2a1a;
+  margin-top: 8px;
+}
+
+/* Select */
+.contact__select-wrap {
+  position: relative;
+  max-width: 480px;
+}
+
+.contact__select-wrap::after {
+  content: "";
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 10px;
+  height: 10px;
+  border-right: 2px solid #999;
+  border-bottom: 2px solid #999;
+  transform: translateY(-60%) rotate(45deg);
+  pointer-events: none;
+}
+
+.contact__select {
+  width: 100%;
+  padding: 12px 40px 12px 16px;
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 15px;
+  color: #3b2a1a;
+  background-color: #fff;
+  border: 1px solid #bbb2ad;
+  border-radius: 4px;
+  appearance: none;
+  -webkit-appearance: none;
+  cursor: pointer;
+}
+
+/* Input & Textarea */
+.contact__input,
+.contact__textarea {
+  width: 100%;
+  padding: 12px 16px;
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 15px;
+  color: #3b2a1a;
+  background-color: #fff;
+  border: 1px solid #bbb2ad;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.contact__textarea {
+  resize: vertical;
+  min-height: 200px;
+}
+
+.contact__input:focus,
+.contact__textarea:focus,
+.contact__select:focus {
+  outline: none;
+  border-color: #8a7a6e;
+}
+
+/* Submit */
+.contact__submit {
+  margin-top: 48px;
+  text-align: center;
+}
+
+.contact__btn {
+  display: inline-block;
+  min-width: 340px;
+  padding: 18px 56px;
+  font-family: "Noto Sans JP", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #2b0f09;
+  background-color: #ffb300;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  letter-spacing: 0.1em;
+  transition: opacity 0.3s;
+}
+
+.contact__btn:hover {
+  opacity: 0.8;
+}
+
+/* ============================================
+   Responsive
+   ============================================ */
+@media (max-width: 768px) {
+  .contact {
+    padding: 0 0 64px;
+  }
+
+  .contact__inner {
+    padding: 0 20px;
+  }
+
+  .contact__heading {
+    font-size: 18px;
+    margin-bottom: 28px;
+  }
+
+  .contact__select-wrap {
+    max-width: 100%;
+  }
+
+  .contact__input,
+  .contact__textarea,
+  .contact__select {
+    font-size: 14px;
+  }
+
+  .contact__btn {
+    width: 100%;
+    max-width: 300px;
+    font-size: 15px;
+    padding: 16px 32px;
+  }
+}
